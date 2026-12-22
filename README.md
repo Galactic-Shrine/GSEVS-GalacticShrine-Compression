@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Compression`
 
 Compression facilities shared by GSEVS modules.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation

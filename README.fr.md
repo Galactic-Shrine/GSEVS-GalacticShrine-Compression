@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Compression`
 
 Fonctions de compression partagées par les modules GSEVS.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation
